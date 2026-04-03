@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 479be9882802e1e42bdf505f7704e619
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8032246014793237428
+    second: ChocoChipsSprite_0
+  - first:
+      213: 6551762239539301652
+    second: ChocoChipsSprite_1
+  - first:
+      213: 8393151220631458142
+    second: ChocoChipsSprite_2
+  - first:
+      213: -4061267525957067292
+    second: ChocoChipsSprite_3
+  - first:
+      213: 6891944855980238121
+    second: ChocoChipsSprite_4
+  - first:
+      213: 2766870393092706116
+    second: ChocoChipsSprite_5
+  - first:
+      213: 8645507772723312079
+    second: ChocoChipsSprite_6
+  - first:
+      213: -1868650377179991818
+    second: ChocoChipsSprite_7
+  - first:
+      213: 7741411554034321338
+    second: ChocoChipsSprite_8
+  - first:
+      213: -26205415893139225
+    second: ChocoChipsSprite_9
+  - first:
+      213: -4107975612102686238
+    second: ChocoChipsSprite_10
+  - first:
+      213: -8843961845943584312
+    second: ChocoChipsSprite_11
+  - first:
+      213: 7647218501209042142
+    second: ChocoChipsSprite_12
+  - first:
+      213: 3015455039063758143
+    second: ChocoChipsSprite_13
+  - first:
+      213: 4789789392303836352
+    second: ChocoChipsSprite_14
+  - first:
+      213: 3880113040495776047
+    second: ChocoChipsSprite_15
+  - first:
+      213: -727455791287480755
+    second: ChocoChipsSprite_16
+  - first:
+      213: 9008721180754282417
+    second: ChocoChipsSprite_17
+  - first:
+      213: 6777508839255365503
+    second: ChocoChipsSprite_18
+  - first:
+      213: 4652380629594271096
+    second: ChocoChipsSprite_19
+  - first:
+      213: -4300259105220905161
+    second: ChocoChipsSprite_20
+  - first:
+      213: 5548284885916320242
+    second: ChocoChipsSprite_21
+  - first:
+      213: 2241124677619587288
+    second: ChocoChipsSprite_22
+  - first:
+      213: 9205327260079804877
+    second: ChocoChipsSprite_23
+  - first:
+      213: 1352973238533993287
+    second: ChocoChipsSprite_24
+  - first:
+      213: 9159463503581131249
+    second: ChocoChipsSprite_25
+  - first:
+      213: 146833050691790864
+    second: ChocoChipsSprite_26
+  - first:
+      213: -1820151608852769834
+    second: ChocoChipsSprite_27
+  - first:
+      213: 7241597373147279885
+    second: ChocoChipsSprite_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChocoChipsSprite_0
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 869
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cb3b36ecab78090800000000000000
+      internalID: -8032246014793237428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_1
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 845
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dce8c4b098cea50800000000000000
+      internalID: 6551762239539301652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_2
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 900
+        width: 75
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51dfdbf0967a7470800000000000000
+      internalID: 8393151220631458142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_3
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 788
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eddf71e3ba73a7c0800000000000000
+      internalID: -4061267525957067292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_4
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 774
+        width: 80
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9256848d45b15af50800000000000000
+      internalID: 6891944855980238121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_5
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 725
+        width: 76
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f06d786f5e56620800000000000000
+      internalID: 2766870393092706116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_6
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 757
+        width: 52
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc53d0073830bf770800000000000000
+      internalID: 8645507772723312079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_7
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 694
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f079cae1683116e0800000000000000
+      internalID: -1868650377179991818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_8
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 670
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7025aeac40f6b60800000000000000
+      internalID: 7741411554034321338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_9
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 666
+        width: 97
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e08f762056e2aff0800000000000000
+      internalID: -26205415893139225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_10
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 641
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9c6ae12f98df6c0800000000000000
+      internalID: -4107975612102686238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_11
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 676
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9bc65fe8fe34580800000000000000
+      internalID: -8843961845943584312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_12
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 652
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc2c5cc5b0602a60800000000000000
+      internalID: 7647218501209042142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_13
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 613
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f359e87a16c09d920800000000000000
+      internalID: 3015455039063758143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_14
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 599
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc443d2310c87240800000000000000
+      internalID: 4789789392303836352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_15
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 595
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f219c1ba04ee8d530800000000000000
+      internalID: 3880113040495776047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 582
+        width: 51
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e4282efce87e5f0800000000000000
+      internalID: -727455791287480755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_17
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 566
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b785630f28650d70800000000000000
+      internalID: 9008721180754282417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_18
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 491
+        width: 97
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77d2e9616c8e0e50800000000000000
+      internalID: 6777508839255365503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_19
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 444
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87defd28883909040800000000000000
+      internalID: 4652380629594271096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_20
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 466
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7373b27a0296254c0800000000000000
+      internalID: -4300259105220905161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_21
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 475
+        width: 75
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f106b925b77ffc40800000000000000
+      internalID: 5548284885916320242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_22
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 473
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d890e235031a1f10800000000000000
+      internalID: 2241124677619587288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_23
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 363
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1d6420f54efbf70800000000000000
+      internalID: 9205327260079804877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_24
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 420
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743bd69fdf9b6c210800000000000000
+      internalID: 1352973238533993287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_25
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 332
+        width: 52
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1bb101783fc1f70800000000000000
+      internalID: 9159463503581131249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_26
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 349
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01865c3b1e7a90200800000000000000
+      internalID: 146833050691790864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_27
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 241
+        width: 97
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d399fc51c58db6e0800000000000000
+      internalID: -1820151608852769834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChocoChipsSprite_28
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 216
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0278d871725f7460800000000000000
+      internalID: 7241597373147279885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChocoChipsSprite_0: -8032246014793237428
+      ChocoChipsSprite_1: 6551762239539301652
+      ChocoChipsSprite_10: -4107975612102686238
+      ChocoChipsSprite_11: -8843961845943584312
+      ChocoChipsSprite_12: 7647218501209042142
+      ChocoChipsSprite_13: 3015455039063758143
+      ChocoChipsSprite_14: 4789789392303836352
+      ChocoChipsSprite_15: 3880113040495776047
+      ChocoChipsSprite_16: -727455791287480755
+      ChocoChipsSprite_17: 9008721180754282417
+      ChocoChipsSprite_18: 6777508839255365503
+      ChocoChipsSprite_19: 4652380629594271096
+      ChocoChipsSprite_2: 8393151220631458142
+      ChocoChipsSprite_20: -4300259105220905161
+      ChocoChipsSprite_21: 5548284885916320242
+      ChocoChipsSprite_22: 2241124677619587288
+      ChocoChipsSprite_23: 9205327260079804877
+      ChocoChipsSprite_24: 1352973238533993287
+      ChocoChipsSprite_25: 9159463503581131249
+      ChocoChipsSprite_26: 146833050691790864
+      ChocoChipsSprite_27: -1820151608852769834
+      ChocoChipsSprite_28: 7241597373147279885
+      ChocoChipsSprite_3: -4061267525957067292
+      ChocoChipsSprite_4: 6891944855980238121
+      ChocoChipsSprite_5: 2766870393092706116
+      ChocoChipsSprite_6: 8645507772723312079
+      ChocoChipsSprite_7: -1868650377179991818
+      ChocoChipsSprite_8: 7741411554034321338
+      ChocoChipsSprite_9: -26205415893139225
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

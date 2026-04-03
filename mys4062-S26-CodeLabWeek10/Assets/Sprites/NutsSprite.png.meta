@@ -1,0 +1,2015 @@
+fileFormatVersion: 2
+guid: dc4bc9f6916a0484ba07f643507b9970
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 726028900380315312
+    second: NutsSprite_0
+  - first:
+      213: 4320131297548771419
+    second: NutsSprite_1
+  - first:
+      213: -9178846163585809389
+    second: NutsSprite_2
+  - first:
+      213: 1759376911122099056
+    second: NutsSprite_3
+  - first:
+      213: -5870025615106838815
+    second: NutsSprite_4
+  - first:
+      213: 1461325334960004201
+    second: NutsSprite_5
+  - first:
+      213: -6366406563105940225
+    second: NutsSprite_6
+  - first:
+      213: -71657605118652752
+    second: NutsSprite_7
+  - first:
+      213: 1228688144837901839
+    second: NutsSprite_8
+  - first:
+      213: -4946095056171864017
+    second: NutsSprite_9
+  - first:
+      213: -3381677747981545991
+    second: NutsSprite_10
+  - first:
+      213: 2847997465189944059
+    second: NutsSprite_11
+  - first:
+      213: 962426291714836580
+    second: NutsSprite_12
+  - first:
+      213: 6789370737679335114
+    second: NutsSprite_13
+  - first:
+      213: -1500711930291493485
+    second: NutsSprite_14
+  - first:
+      213: -2212810789738050602
+    second: NutsSprite_15
+  - first:
+      213: -4867922209126639628
+    second: NutsSprite_16
+  - first:
+      213: -377208158243474867
+    second: NutsSprite_17
+  - first:
+      213: 3521446775766760729
+    second: NutsSprite_18
+  - first:
+      213: 3156911603864764285
+    second: NutsSprite_19
+  - first:
+      213: 2286262913753288665
+    second: NutsSprite_20
+  - first:
+      213: -2675752932073603004
+    second: NutsSprite_21
+  - first:
+      213: 1142918917834475278
+    second: NutsSprite_22
+  - first:
+      213: 8690993480839225361
+    second: NutsSprite_23
+  - first:
+      213: 4722299903214843953
+    second: NutsSprite_24
+  - first:
+      213: 4664471019761609153
+    second: NutsSprite_25
+  - first:
+      213: 4658765375724206252
+    second: NutsSprite_26
+  - first:
+      213: -5250207478389639203
+    second: NutsSprite_27
+  - first:
+      213: -7088543001609370415
+    second: NutsSprite_28
+  - first:
+      213: 4157993214074232201
+    second: NutsSprite_29
+  - first:
+      213: 2538205971295192683
+    second: NutsSprite_30
+  - first:
+      213: 5986302912665375297
+    second: NutsSprite_31
+  - first:
+      213: -4232991893864547430
+    second: NutsSprite_32
+  - first:
+      213: -9152995089962076591
+    second: NutsSprite_33
+  - first:
+      213: -5018331321423469004
+    second: NutsSprite_34
+  - first:
+      213: 7427073422236746576
+    second: NutsSprite_35
+  - first:
+      213: 7518851427671037452
+    second: NutsSprite_36
+  - first:
+      213: 672585799521746554
+    second: NutsSprite_37
+  - first:
+      213: 4145754445595864480
+    second: NutsSprite_38
+  - first:
+      213: 6102483637582428165
+    second: NutsSprite_39
+  - first:
+      213: 8329411203796787766
+    second: NutsSprite_40
+  - first:
+      213: 1034385406438877069
+    second: NutsSprite_41
+  - first:
+      213: -7769147323439388428
+    second: NutsSprite_42
+  - first:
+      213: 1068877774206675882
+    second: NutsSprite_43
+  - first:
+      213: 246993261509880312
+    second: NutsSprite_44
+  - first:
+      213: 2873305054803481728
+    second: NutsSprite_45
+  - first:
+      213: 16747463043458262
+    second: NutsSprite_46
+  - first:
+      213: 1809010677289911350
+    second: NutsSprite_47
+  - first:
+      213: -1310033375652681491
+    second: NutsSprite_48
+  - first:
+      213: 8515623028465425651
+    second: NutsSprite_49
+  - first:
+      213: -5907503828688200843
+    second: NutsSprite_50
+  - first:
+      213: -5346213420405599450
+    second: NutsSprite_51
+  - first:
+      213: 7353362525511211126
+    second: NutsSprite_52
+  - first:
+      213: -6611865297977216823
+    second: NutsSprite_53
+  - first:
+      213: -7313334884873129329
+    second: NutsSprite_54
+  - first:
+      213: 4060785600112319666
+    second: NutsSprite_55
+  - first:
+      213: -3153570667734202670
+    second: NutsSprite_56
+  - first:
+      213: 2169896810336422218
+    second: NutsSprite_57
+  - first:
+      213: -3309558772688142748
+    second: NutsSprite_58
+  - first:
+      213: -954793790618894518
+    second: NutsSprite_59
+  - first:
+      213: 5986633483275866208
+    second: NutsSprite_60
+  - first:
+      213: 4241853569992849291
+    second: NutsSprite_61
+  - first:
+      213: -8316876330517767447
+    second: NutsSprite_62
+  - first:
+      213: 3252307104625637857
+    second: NutsSprite_63
+  - first:
+      213: -2109448453484051349
+    second: NutsSprite_64
+  - first:
+      213: 6175339586335508706
+    second: NutsSprite_65
+  - first:
+      213: -1677911327455425062
+    second: NutsSprite_66
+  - first:
+      213: 455757815108044895
+    second: NutsSprite_67
+  - first:
+      213: 8871567659855536512
+    second: NutsSprite_68
+  - first:
+      213: -1718045092250265207
+    second: NutsSprite_69
+  - first:
+      213: 3270904555037096407
+    second: NutsSprite_70
+  - first:
+      213: -8913803637363729275
+    second: NutsSprite_71
+  - first:
+      213: 2374481682881807460
+    second: NutsSprite_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NutsSprite_0
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 885
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be06df207f531a00800000000000000
+      internalID: 726028900380315312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_1
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 927
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50217da68034fb30800000000000000
+      internalID: 4320131297548771419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_2
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 935
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314c28bbb003e9080800000000000000
+      internalID: -9178846163585809389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_3
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 890
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07be475aaff8a6810800000000000000
+      internalID: 1759376911122099056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_4
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 903
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eeec15cdca798ea0800000000000000
+      internalID: -5870025615106838815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_5
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 880
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cd19356aba74410800000000000000
+      internalID: 1461325334960004201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_6
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 856
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcda5626faf5a7a0800000000000000
+      internalID: -6366406563105940225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_7
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 826
+        width: 64
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be827da9cb610ff0800000000000000
+      internalID: -71657605118652752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_8
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 868
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0efbcc9b5d2d0110800000000000000
+      internalID: 1228688144837901839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_9
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f207f8f70c0fb5bb0800000000000000
+      internalID: -4946095056171864017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_10
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 792
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd87be410ed111d0800000000000000
+      internalID: -3381677747981545991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_11
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 804
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa0cd1fa9e168720800000000000000
+      internalID: 2847997465189944059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_12
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 743
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468c828fc993b5d00800000000000000
+      internalID: 962426291714836580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_13
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 761
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acefecbd6b0b83e50800000000000000
+      internalID: 6789370737679335114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_14
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 761
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395e8c453766c2be0800000000000000
+      internalID: -1500711930291493485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_15
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 737
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db038a8f448a41e0800000000000000
+      internalID: -2212810789738050602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_16
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 785
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f795caca8aa17cb0800000000000000
+      internalID: -4867922209126639628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_17
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 714
+        width: 62
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42b489bd23e3caf0800000000000000
+      internalID: -377208158243474867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_18
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 747
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91db5056f21bed030800000000000000
+      internalID: 3521446775766760729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_19
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 684
+        width: 84
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ffaafa06a9fcb20800000000000000
+      internalID: 3156911603864764285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_20
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 726
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df0a65c1007abf10800000000000000
+      internalID: 2286262913753288665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_21
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 723
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4400b0192e0dddad0800000000000000
+      internalID: -2675752932073603004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_22
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 730
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07099843b67cdf00800000000000000
+      internalID: 1142918917834475278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_23
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 694
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11068a2268c9c9870800000000000000
+      internalID: 8690993480839225361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_24
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 661
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1387bfdfdbaf88140800000000000000
+      internalID: 4722299903214843953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_25
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 681
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9aef5dda78bb040800000000000000
+      internalID: 4664471019761609153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_26
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 685
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca83eef0d6247a040800000000000000
+      internalID: 4658765375724206252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_27
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 699
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd77c7d7d148327b0800000000000000
+      internalID: -5250207478389639203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_28
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 675
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d40efd52bf60ad90800000000000000
+      internalID: -7088543001609370415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_29
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 668
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d11675cc824b930800000000000000
+      internalID: 4157993214074232201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_30
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 632
+        width: 78
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6643d502e4893320800000000000000
+      internalID: 2538205971295192683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_31
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 622
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1425e4348ce931350800000000000000
+      internalID: 5986302912665375297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_32
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 664
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b7815cc446145c0800000000000000
+      internalID: -4232991893864547430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_33
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 618
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1567ae7d5770af080800000000000000
+      internalID: -9152995089962076591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_34
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 638
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436665d504e4b5ab0800000000000000
+      internalID: -5018331321423469004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_35
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 600
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0538a2d5de3421760800000000000000
+      internalID: 7427073422236746576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_36
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 558
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0655417983585860800000000000000
+      internalID: 7518851427671037452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_37
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 606
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e377d9831855900800000000000000
+      internalID: 672585799521746554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_38
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 580
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adecbff3bda88930800000000000000
+      internalID: 4145754445595864480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_39
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 541
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508fbb9398060b450800000000000000
+      internalID: 6102483637582428165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_40
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 548
+        width: 63
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6326776db53089370800000000000000
+      internalID: 8329411203796787766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_41
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 576
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8723a7fb00ea5e00800000000000000
+      internalID: 1034385406438877069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_42
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 499
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8e7ba0ca17e2490800000000000000
+      internalID: -7769147323439388428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_43
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 503
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab26e72caa65de00800000000000000
+      internalID: 1068877774206675882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_44
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 517
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9263e001f7d6300800000000000000
+      internalID: 246993261509880312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_45
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 493
+        width: 65
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08455e259b700e720800000000000000
+      internalID: 2873305054803481728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_46
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 510
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d428999abf7b3000800000000000000
+      internalID: 16747463043458262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_47
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 470
+        width: 61
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63401ce50a5ea1910800000000000000
+      internalID: 1809010677289911350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_48
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 440
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8e050f593d1dde0800000000000000
+      internalID: -1310033375652681491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_49
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 482
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc51d4d6029d2670800000000000000
+      internalID: 8515623028465425651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_50
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 445
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b97cd2194540ea0800000000000000
+      internalID: -5907503828688200843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_51
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 450
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6235c47383f6ec5b0800000000000000
+      internalID: -5346213420405599450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_52
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 417
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678d3c5d1446c0660800000000000000
+      internalID: 7353362525511211126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_53
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 396
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0f55bea8fed34a0800000000000000
+      internalID: -6611865297977216823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_54
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 438
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f823aaf7ba0d18a90800000000000000
+      internalID: -7313334884873129329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_55
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 424
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc57b30dfeca5830800000000000000
+      internalID: 4060785600112319666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_56
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 398
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d68c9f9f244c34d0800000000000000
+      internalID: -3153570667734202670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_57
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 414
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a490b5307a50d1e10800000000000000
+      internalID: 2169896810336422218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_58
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 390
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e35aeb4d51212d0800000000000000
+      internalID: -3309558772688142748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_59
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 374
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f796c2b14efb2f0800000000000000
+      internalID: -954793790618894518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_60
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 367
+        width: 62
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0601e1b3f6bc41350800000000000000
+      internalID: 5986633483275866208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_61
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 394
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8775acf8571eda30800000000000000
+      internalID: 4241853569992849291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_62
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 379
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea52a6ca05849c80800000000000000
+      internalID: -8316876330517767447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_63
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 314
+        width: 63
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9b0b78414822d20800000000000000
+      internalID: 3252307104625637857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_64
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 328
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b640612decbb9b2e0800000000000000
+      internalID: -2109448453484051349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_65
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 322
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e88feaa2a633b550800000000000000
+      internalID: 6175339586335508706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_66
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 315
+        width: 58
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add4a62a98cd6b8e0800000000000000
+      internalID: -1677911327455425062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_67
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 337
+        width: 64
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f588f11715d235600800000000000000
+      internalID: 455757815108044895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_68
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 296
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081688678c32e1b70800000000000000
+      internalID: 8871567659855536512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_69
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 272
+        width: 57
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989d15857174828e0800000000000000
+      internalID: -1718045092250265207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_70
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 291
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d97131ec56946d20800000000000000
+      internalID: 3270904555037096407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_71
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 211
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c9955b1decb4480800000000000000
+      internalID: -8913803637363729275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NutsSprite_72
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 225
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46487d1928ad3f020800000000000000
+      internalID: 2374481682881807460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NutsSprite_0: 726028900380315312
+      NutsSprite_1: 4320131297548771419
+      NutsSprite_10: -3381677747981545991
+      NutsSprite_11: 2847997465189944059
+      NutsSprite_12: 962426291714836580
+      NutsSprite_13: 6789370737679335114
+      NutsSprite_14: -1500711930291493485
+      NutsSprite_15: -2212810789738050602
+      NutsSprite_16: -4867922209126639628
+      NutsSprite_17: -377208158243474867
+      NutsSprite_18: 3521446775766760729
+      NutsSprite_19: 3156911603864764285
+      NutsSprite_2: -9178846163585809389
+      NutsSprite_20: 2286262913753288665
+      NutsSprite_21: -2675752932073603004
+      NutsSprite_22: 1142918917834475278
+      NutsSprite_23: 8690993480839225361
+      NutsSprite_24: 4722299903214843953
+      NutsSprite_25: 4664471019761609153
+      NutsSprite_26: 4658765375724206252
+      NutsSprite_27: -5250207478389639203
+      NutsSprite_28: -7088543001609370415
+      NutsSprite_29: 4157993214074232201
+      NutsSprite_3: 1759376911122099056
+      NutsSprite_30: 2538205971295192683
+      NutsSprite_31: 5986302912665375297
+      NutsSprite_32: -4232991893864547430
+      NutsSprite_33: -9152995089962076591
+      NutsSprite_34: -5018331321423469004
+      NutsSprite_35: 7427073422236746576
+      NutsSprite_36: 7518851427671037452
+      NutsSprite_37: 672585799521746554
+      NutsSprite_38: 4145754445595864480
+      NutsSprite_39: 6102483637582428165
+      NutsSprite_4: -5870025615106838815
+      NutsSprite_40: 8329411203796787766
+      NutsSprite_41: 1034385406438877069
+      NutsSprite_42: -7769147323439388428
+      NutsSprite_43: 1068877774206675882
+      NutsSprite_44: 246993261509880312
+      NutsSprite_45: 2873305054803481728
+      NutsSprite_46: 16747463043458262
+      NutsSprite_47: 1809010677289911350
+      NutsSprite_48: -1310033375652681491
+      NutsSprite_49: 8515623028465425651
+      NutsSprite_5: 1461325334960004201
+      NutsSprite_50: -5907503828688200843
+      NutsSprite_51: -5346213420405599450
+      NutsSprite_52: 7353362525511211126
+      NutsSprite_53: -6611865297977216823
+      NutsSprite_54: -7313334884873129329
+      NutsSprite_55: 4060785600112319666
+      NutsSprite_56: -3153570667734202670
+      NutsSprite_57: 2169896810336422218
+      NutsSprite_58: -3309558772688142748
+      NutsSprite_59: -954793790618894518
+      NutsSprite_6: -6366406563105940225
+      NutsSprite_60: 5986633483275866208
+      NutsSprite_61: 4241853569992849291
+      NutsSprite_62: -8316876330517767447
+      NutsSprite_63: 3252307104625637857
+      NutsSprite_64: -2109448453484051349
+      NutsSprite_65: 6175339586335508706
+      NutsSprite_66: -1677911327455425062
+      NutsSprite_67: 455757815108044895
+      NutsSprite_68: 8871567659855536512
+      NutsSprite_69: -1718045092250265207
+      NutsSprite_7: -71657605118652752
+      NutsSprite_70: 3270904555037096407
+      NutsSprite_71: -8913803637363729275
+      NutsSprite_72: 2374481682881807460
+      NutsSprite_8: 1228688144837901839
+      NutsSprite_9: -4946095056171864017
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
